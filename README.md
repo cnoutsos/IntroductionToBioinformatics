@@ -6,7 +6,7 @@
 
 ISBN 9798234257796 · Author website: <https://cnoutsos.github.io>
 
-This repository holds the companion materials for the book: every code example from the 18 chapters, the data sets from Appendix C, and the answer key to the end-of-chapter Review Questions.
+This repository holds the companion materials for the book: every code example from the 18 chapters and the data sets from Appendix C.
 
 <br clear="right">
 
@@ -17,7 +17,6 @@ This repository holds the companion materials for the book: every code example f
 | [`datasets/`](datasets/) | All data sets from Appendix C, with a README and scripts to regenerate or download them |
 | [`code/chNN_<title>/`](code/) | Every R, Python and shell example from each chapter (`chNN.R`, `chNN.py`, `chNN.sh`), plus helper scripts |
 | [`code/appendixE_pseudocode/`](code/appendixE_pseudocode/) | Appendix E pseudocode tasks in R and Python |
-| [`answers/`](answers/) | Answer key (Word, PDF and per-chapter Markdown), answer scripts and their figures |
 
 ## Chapters
 
@@ -56,7 +55,7 @@ python3 ../code/ch07_R_and_Python_for_Bioinformatics/ch07.py
 
 ## Software
 
-R ≥ 4.3 (Biostrings, bio3d, DESeq2, limma, ape, phangorn, rentrez, ggplot2, pheatmap, randomForest, httr, jsonlite; airway and org.Hs.eg.db for the answer key), Python ≥ 3.10 (biopython, pandas, numpy, matplotlib, seaborn, scipy, statsmodels, scikit-learn, pydeseq2, pysam, pyteomics, inmoose), and BLAST+, HMMER, MUSCLE 5, MAFFT, FastTree, IQ-TREE 2, EMBOSS, bwa, samtools, bcftools and FastQC. Two commands install everything:
+R ≥ 4.3 (Biostrings, bio3d, DESeq2, limma, ape, phangorn, rentrez, ggplot2, pheatmap, randomForest, httr, jsonlite, airway, org.Hs.eg.db), Python ≥ 3.10 (biopython, pandas, numpy, matplotlib, seaborn, scipy, statsmodels, scikit-learn, pydeseq2, pysam, pyteomics, inmoose), and BLAST+, HMMER, MUSCLE 5, MAFFT, FastTree, IQ-TREE 2, EMBOSS, bwa, samtools, bcftools and FastQC. Two commands install everything:
 
 ```bash
 conda create -n bioinfo-book -c conda-forge -c bioconda python=3.11 r-base=4.3 \
